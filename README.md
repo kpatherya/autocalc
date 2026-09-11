@@ -3,6 +3,8 @@
 _Kausar Patherya, Batuhan Altundas, Matthew Gombolay_  
 _Georgia Institute of Technology_
 
+Project metadata: [CONTRIBUTING.md](CONTRIBUTING.md) · [CITATION.cff](CITATION.cff) · [LICENSE](LICENSE)
+
 ---
 
 ## What is AutoCaLC?
@@ -87,6 +89,12 @@ causal-core-su25/
 
 ## Quick Start
 
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
 ### Training AutoCaLC
 
 ```bash
@@ -152,6 +160,18 @@ If you use this work, please cite:
   institution={Georgia Institute of Technology}
 }
 ```
+
+For citable software metadata, see [CITATION.cff](CITATION.cff).
+
+---
+
+## Artifact Storage
+
+Historical model checkpoints and run archives are not maintained in Git history
+as zip blobs. Store large binary artifacts in external object storage or GitHub
+Release assets and keep only index metadata in this repository.
+
+See [docs/ARTIFACT_STORAGE.md](docs/ARTIFACT_STORAGE.md).
 
 ---
 
