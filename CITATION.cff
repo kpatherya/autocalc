@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: AutoCaLC
+message: If you use this repository, please cite it using the metadata below.
+type: software
+authors:
+  - family-names: Patherya
+    given-names: Kausar
+  - family-names: Altundas
+    given-names: Batuhan
+  - family-names: Gombolay
+    given-names: Matthew
+repository-code: https://github.com/kpatherya/autocalc
+url: https://github.com/kpatherya/autocalc
+version: 0.1.0
+date-released: 2026-09-10
+license: MIT
