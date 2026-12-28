@@ -192,3 +192,7 @@ tmp/
 # Runtime files
 *.pid
 *.lock
+
+# Cloud credentials (never commit)
+.aws/
+**/.aws/
