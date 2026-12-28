@@ -2824,14 +2824,17 @@ def main():
     parser.add_argument('--info_update_freq', type=int, default=1000, help='Info ensemble update frequency')
     parser.add_argument('--info_batch_size', type=int, default=256, help='Info ensemble training batch size')
     parser.add_argument('--replacement', action='store_true', help='Allow intervention replacement (same intervention can be selected multiple times)')
-    parser.add_argument('--device_id', type=int, default=6, choices=[6, 7], help='GPU device ID to use (6 or 7)')
+    parser.add_argument('--device_id', type=int, default=6, help='GPU device ID to use when CUDA is available')
 
     args = parser.parse_args()
 
-    # Set up GPU device
-    device = torch.device(f"cuda:{args.device_id}")
-    torch.cuda.set_device(args.device_id)
-    logging.info(f"Using GPU device: {device}")
+    # Set up device: use the requested GPU when CUDA is available, otherwise CPU
+    if torch.cuda.is_available():
+        device = torch.device(f"cuda:{args.device_id}")
+        torch.cuda.set_device(args.device_id)
+    else:
+        device = torch.device("cpu")
+    logging.info(f"Using device: {device}")
     
     # Store device in args for access throughout the script
     args.device = device
