@@ -63,6 +63,10 @@ pip install -r requirements.txt
 `requirements.txt` pins `numpy==1.21.6`. causal-world 1.2 uses `np.bool`,
 which numpy 1.24 removed.
 
+The original conda environment (Python 3.7.4) is exported in
+`archive/clean_env.yml` (`conda env create -f archive/clean_env.yml`). It was
+not tested here.
+
 ### Pretrained student models
 
 Every entry point loads a pretrained PPO student from
